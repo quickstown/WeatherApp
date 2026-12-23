@@ -15,35 +15,27 @@
 </p>
 
 
-#### Simple and Beautiful Weather App using Java.
+Простое и красивое приложение погоды на Java.
+Я использую https://openweathermap.org/ для получения всех данных через JSON-файл.
 
-I am using **https://openweathermap.org/** to get all the data using JSON file.
+Шаги:
+Сначала вам нужно создать там аккаунт.
 
-### Steps :
+Затем сгенерировать уникальный API-ключ для получения всех данных из JSON-файла.
 
-> First, you have to create a account on it.
+Вставьте ваш API-КЛЮЧ в файл LocationCord.java следующим образом:
 
-> Then, generate a a unique API key to get all the data from the JSON file.
-
-> Paste you **API KEY** in **_LocationCord.java_** file as
-
-```
 public final static String API_KEY = "81a26c8f0de407b94623e9f43e825679";
-```
 
-<br/>
+Вызов API-ключа с этого сайта: https://openweathermap.org/api/one-call-3
+API One Call предоставляет следующие погодные данные для любых географических координат:
+Текущая погода
+Поминутный прогноз на 1 час
+Почасовой прогноз на 48 часов
+Ежедневный прогноз на 8 дней
+Национальные предупреждения о погоде
+Исторические погодные данные за 40+ лет назад (с 1 января 1979 года)
+Примечание:
+Единый API-ключ
 
-#### API key calling from this website : **https://openweathermap.org/api/one-call-3**
 
-#### The One Call API provides the following weather data for any geographical coordinates:
-
-- Current weather
-- Minute forecast for 1 hour
-- Hourly forecast for 48 hours
-- Daily forecast for 8 days
-- National weather alerts
-- Historical weather data for 40+ years back (since January 1, 1979)
-
-##### Note :
-
-> Single API key on have
